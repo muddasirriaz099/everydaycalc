@@ -105,19 +105,24 @@ main a{overflow-wrap:anywhere}a.btn{overflow-wrap:normal}
 @media(min-width:700px){.cards{grid-template-columns:1fr 1fr;gap:12px}.cards .tool{padding:14px 16px}.cards .tool img{width:52px;height:52px}}
 .points{grid-template-columns:1fr 1fr;gap:10px;font-size:14px;line-height:1.5}.points div{padding:12px 14px}.points b{font-size:15px}
 @media(min-width:900px){.points{grid-template-columns:repeat(4,1fr)}}
-header.site{border-top:3px solid #1d4ed8;box-shadow:0 1px 10px rgba(15,23,42,.05)}
-nav.main a:hover,nav.main a[aria-current]{background:#eff6ff;color:#1d4ed8}
-footer.site{background:#0b1b45;border-top:0;color:#b6c2e0;padding:44px 0 22px;margin-top:64px}
+header.site{background:linear-gradient(90deg,#1d4ed8,#1e40af 55%,#1e3a8a);border:0;border-bottom:3px solid #facc15;box-shadow:0 2px 14px rgba(29,78,216,.25)}
+header.site .brand{color:#fff}header.site .brand b{color:#facc15}
+.js .menubtn{background:rgba(255,255,255,.14);border-color:rgba(255,255,255,.4);color:#fff}.js .menubtn:hover{background:rgba(255,255,255,.24)}
+.menubtn .bars{background:#fff;box-shadow:0 5px 0 #fff,0 -5px 0 #fff}
+.js nav.main{border-top:3px solid #facc15}
+.js nav.main a{color:#334155;background:#f8fafc}.js nav.main a:hover,.js nav.main a[aria-current]{background:#dbeafe;color:#1d4ed8}
+footer.site{background:linear-gradient(180deg,#1e3a8a 0%,#0b1b45 100%);border-top:4px solid #facc15;color:#b6c2e0;padding:44px 0 22px;margin-top:64px}
 footer.site .fgrid{display:grid;grid-template-columns:1fr 1fr;gap:28px 24px}
 footer.site .fbrand{grid-column:1/-1}
 footer.site .fb-logo{display:flex;align-items:center;gap:10px;color:#fff;font-size:22px;font-weight:800;letter-spacing:-.3px;margin-bottom:8px}
 footer.site .fb-logo img{width:36px;height:36px}footer.site .fb-logo b{color:#facc15}
 footer.site .fbrand p{max-width:340px;font-size:14.5px;line-height:1.55;color:#b6c2e0;margin-bottom:16px}
 footer.site .soc{display:flex;flex-wrap:wrap;gap:8px}
-footer.site .soc a{display:flex;align-items:center;justify-content:center;width:42px;height:42px;margin:0;border-radius:50%;background:rgba(255,255,255,.1);color:#fff;transition:.15s}
-footer.site .soc a:hover{background:#facc15;color:#0b1b45;transform:translateY(-2px)}
-footer.site .soc svg{width:20px;height:20px;display:block}
-footer.site h3{color:#fff;font-size:13px;text-transform:uppercase;letter-spacing:.08em;margin:0 0 12px}
+footer.site .soc{flex-wrap:nowrap}footer.site .soc a{display:flex;align-items:center;justify-content:center;width:36px;height:36px;margin:0;border-radius:50%;background:#fff;color:#1e3a8a;transition:.15s}
+footer.site .soc a.s-facebook{background:#1877f2;color:#fff}footer.site .soc a.s-x{background:#000;color:#fff}footer.site .soc a.s-instagram{background:linear-gradient(45deg,#f9a825,#e1306c 55%,#833ab4);color:#fff}footer.site .soc a.s-threads{background:#101010;color:#fff}footer.site .soc a.s-pinterest{background:#e60023;color:#fff}
+footer.site .soc a:hover{transform:translateY(-3px);box-shadow:0 6px 14px rgba(0,0,0,.35);filter:brightness(1.1)}
+footer.site .soc svg{width:18px;height:18px;display:block}
+footer.site h3{color:#facc15;font-size:13px;text-transform:uppercase;letter-spacing:.08em;margin:0 0 12px}
 footer.site .fcol a{display:block;color:#b6c2e0;margin-bottom:8px;font-size:14.5px}footer.site .fcol a:hover{color:#fff;text-decoration:underline}
 footer.site .fcol.calcs{grid-column:1/-1}footer.site .fcol.calcs .lst{display:grid;grid-template-columns:1fr 1fr;gap:0 24px}
 footer.site .fine{border-top:1px solid rgba(255,255,255,.14);margin:30px 0 0;padding-top:18px;font-size:13px;line-height:1.6;color:#8d9bc4}
