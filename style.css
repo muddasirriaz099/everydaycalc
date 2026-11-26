@@ -105,10 +105,23 @@ main a{overflow-wrap:anywhere}a.btn{overflow-wrap:normal}
 @media(min-width:700px){.cards{grid-template-columns:1fr 1fr;gap:12px}.cards .tool{padding:14px 16px}.cards .tool img{width:52px;height:52px}}
 .points{grid-template-columns:1fr 1fr;gap:10px;font-size:14px;line-height:1.5}.points div{padding:12px 14px}.points b{font-size:15px}
 @media(min-width:900px){.points{grid-template-columns:repeat(4,1fr)}}
-footer.site .cols{display:grid;grid-template-columns:1fr 1fr;gap:18px 24px}
-footer.site .cols>div:first-child{grid-column:1/-1}
-footer.site .cols>div:first-child a{display:inline-block;width:49%;vertical-align:top}
-@media(min-width:700px){footer.site .cols{grid-template-columns:2fr 1fr 1fr}footer.site .cols>div:first-child{grid-column:auto}footer.site .cols>div:first-child a{display:block;width:auto}}
+header.site{border-top:3px solid #1d4ed8;box-shadow:0 1px 10px rgba(15,23,42,.05)}
+nav.main a:hover,nav.main a[aria-current]{background:#eff6ff;color:#1d4ed8}
+footer.site{background:#0b1b45;border-top:0;color:#b6c2e0;padding:44px 0 22px;margin-top:64px}
+footer.site .fgrid{display:grid;grid-template-columns:1fr 1fr;gap:28px 24px}
+footer.site .fbrand{grid-column:1/-1}
+footer.site .fb-logo{display:flex;align-items:center;gap:10px;color:#fff;font-size:22px;font-weight:800;letter-spacing:-.3px;margin-bottom:8px}
+footer.site .fb-logo img{width:36px;height:36px}footer.site .fb-logo b{color:#facc15}
+footer.site .fbrand p{max-width:340px;font-size:14.5px;line-height:1.55;color:#b6c2e0;margin-bottom:16px}
+footer.site .soc{display:flex;flex-wrap:wrap;gap:8px}
+footer.site .soc a{display:flex;align-items:center;justify-content:center;width:42px;height:42px;margin:0;border-radius:50%;background:rgba(255,255,255,.1);color:#fff;transition:.15s}
+footer.site .soc a:hover{background:#facc15;color:#0b1b45;transform:translateY(-2px)}
+footer.site .soc svg{width:20px;height:20px;display:block}
+footer.site h3{color:#fff;font-size:13px;text-transform:uppercase;letter-spacing:.08em;margin:0 0 12px}
+footer.site .fcol a{display:block;color:#b6c2e0;margin-bottom:8px;font-size:14.5px}footer.site .fcol a:hover{color:#fff;text-decoration:underline}
+footer.site .fcol.calcs{grid-column:1/-1}footer.site .fcol.calcs .lst{display:grid;grid-template-columns:1fr 1fr;gap:0 24px}
+footer.site .fine{border-top:1px solid rgba(255,255,255,.14);margin:30px 0 0;padding-top:18px;font-size:13px;line-height:1.6;color:#8d9bc4}
+@media(min-width:760px){footer.site .fgrid{grid-template-columns:1.9fr 2fr .7fr .7fr}footer.site .fbrand,footer.site .fcol.calcs{grid-column:auto}footer.site .fcol.calcs .lst{grid-template-columns:1fr 1fr}}
 /* author box + services page */
 .author{display:flex;gap:14px;align-items:center;border:1px solid var(--line);border-radius:var(--r);padding:14px 16px;background:var(--soft);margin:24px 0}
 .author img{width:64px;height:64px;border-radius:50%;object-fit:cover;flex:none}
