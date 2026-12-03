@@ -3,7 +3,7 @@
 > Free US calculators for work, pay and health. Each page has a calculator, the formula, worked examples, FAQs and links to official sources (DOL, IRS, SSA, CDC).
 
 ## Calculators
-- [Work Hours Calculator](https://mrcalcs.com/work-hours-calculator.html): Daily and weekly hours with breaks, night shifts, overtime and pay.
+- [Work Hours in a Year Calculator](https://mrcalcs.com/work-hours-in-a-year-calculator.html): Working days and work hours in any month or year, with US federal holidays.
 - [Time Card Calculator](https://mrcalcs.com/time-card-calculator.html): Weekly timesheet with lunch breaks: total hours, overtime and pay.
 - [Overtime Calculator](https://mrcalcs.com/overtime-calculator.html): Time-and-a-half and double-time pay, with federal and California daily rules.
 - [Hours Between Times Calculator](https://mrcalcs.com/hours-between-times-calculator.html): How many hours is 8 to 5? Hours and minutes between any two times.
