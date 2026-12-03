@@ -143,3 +143,5 @@ a.btn:hover{filter:brightness(1.1)}a.btn.alt{background:#fff;color:var(--ac);bor
 .stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:10px;margin:12px 0}
 .stats div{border:1px solid var(--line);border-radius:var(--r);padding:12px 14px;background:var(--soft);font-size:14px;color:var(--mut)}
 .stats b{display:block;font-size:22px;color:var(--ink)}
+
+.tool .go{display:inline-block;margin-top:8px;padding:7px 14px;border-radius:999px;background:var(--ac);color:#fff;font-style:normal;font-weight:700;font-size:13px;line-height:1.2}.tool:hover .go{filter:brightness(1.1)}
