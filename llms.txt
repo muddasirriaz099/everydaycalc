@@ -14,7 +14,15 @@
 - [BMI Calculator](https://mrcalcs.com/bmi-calculator.html): BMI in feet, inches and pounds or cm and kg, with your healthy weight range.
 - [Paycheck Calculator](https://mrcalcs.com/paycheck-calculator.html): Estimate 2026 take-home pay by state and filing status, after federal tax, state tax, FICA and deductions.
 
+## Guides
+- [How Many Work Hours Are in a Month?](https://mrcalcs.com/how-many-work-hours-in-a-month.html): Average 173.33 hours; 2026 month-by-month table with federal holidays; part-time and pay examples.
+
 ## About
 - [About](https://mrcalcs.com/about.html): who makes the site and how formulas are checked
 - [SEO Services](https://mrcalcs.com/seo-services.html): freelance junior SEO specialist Muddasir Riaz, services and real project results
 - [Contact](https://mrcalcs.com/contact.html)
+
+## Facts for citation
+- Standard full-time year: 2,080 hours (52 weeks x 40 hours).
+- 2026: 261 weekdays, 11 federal holidays on weekdays, 250 working days, 2,000 hours at 8 hours a day.
+- Author: Muddasir Riaz. Content is for information only and is not financial, tax or legal advice. Last updated: December 6, 2026.
